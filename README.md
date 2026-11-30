@@ -47,6 +47,9 @@ minutes=1; while pgrep -x "ffmpeg" > /dev/null; do sleep 60; echo "\$minutes min
 ### 3. Shrink Desktop Icons (MATE / Caja) all at once
 * **`shrink-desktop-icons.desktop`**:  A desktop launcher that batch-scales all `~/Desktop` icons to `0.8` via `gio set metadata::icon-scale` and refreshes Caja (`caja -q`).
 
+### 4. Compact Keystroke Overlay for Tutorials (`kmcaster-launch.sh`)
+* **[`kmcaster-launch.sh`](https://github.com/flathub/com.whitemagicsoftware.kmcaster/releases/tag/1.1.0)**: Launches the Java keystroke visualizer **kmcaster** (`kmcaster.jar`) with `-d 50` (50px height) so the on-screen keyboard/mouse overlay stays compact and unobtrusive when recording screen tutorials.
+
 ## License
 
 Free to use, modify, and share.
