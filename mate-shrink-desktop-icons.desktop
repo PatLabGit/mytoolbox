@@ -1,0 +1,11 @@
+#!/usr/bin/env xdg-open
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=false
+Exec=bash -c 'for f in ~/Desktop/*; do gio set "$f" metadata::icon-scale 0.8; done && caja -q'
+Icon=/usr/share/icons/ePapirus/64x64/apps/xfce-filemanager.svg
+Icon[en]=org.xfce.panel.tasklist
+Name=Shrink Icons Desktop
+Comment=Resizes desktop icons to 0.8
+Name[en_PH]=mate-shrink-desktop-icons.desktop
