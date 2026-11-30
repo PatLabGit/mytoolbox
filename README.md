@@ -1,5 +1,13 @@
 # mytoolbox
 
+<p align="center">
+  <img src="https://shields.io/badge/Platform-Linux%20Mint%20%7C%20Debian%20%7C%20Ubuntu-4cc61e?style=flat" alt="Platform" />
+  <img src="https://shields.io/badge/License-GNU%20GPL--3.0-007ec6?style=flat" alt="License" />
+  <img src="https://shields.io/badge/DE-MATE-87A556?style=flat" alt="DE | MATE" />
+  <img src="https://shields.io/badge/DE-Cinnamon-DC682E?style=flat" alt="DE | Cinnamon" />
+  <img src="https://shields.io/badge/Bash-Shell-4EAA25?style=flat" alt="Bash | Shell" />
+</p>
+
 A personal collection of lightweight scripts, `.desktop` launchers, and quality-of-life tweaks for Linux desktop environments (**Cinnamon**, **MATE**, **Xfce**, and **KDE Plasma**).
 
 ## Setup & Usage
