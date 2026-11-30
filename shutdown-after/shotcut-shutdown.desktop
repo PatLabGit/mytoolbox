@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=true
+Name=Shotcut Smart Shutdown
+Comment=Monitor export and shutdown with timer
+Exec=bash -c 'minutes=1; while pgrep -x "melt-7" > /dev/null; do sleep 60; echo "$minutes minute(s) in and export still running..."; ((minutes++)); done && systemctl poweroff'
+Icon=/home/patrice/Applications/Shotcut/system-shutdown.png
+Categories=Utility;
+Name[en_PH]=shotcut-shutdown.desktop

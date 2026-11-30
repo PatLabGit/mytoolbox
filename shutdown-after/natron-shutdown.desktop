@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=true
+Name=Natron Smart Shutdown
+Comment=Monitor Natron render and shutdown when finished
+Exec=bash -c 'minutes=1; while pgrep -x "NatronRenderer" > /dev/null; do sleep 60; echo "$minutes minute(s) in and render still running..."; ((minutes++)); done && systemctl poweroff'
+Icon=system-shutdown
+Categories=Utility;
+

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Terminal=true
+Name=OpenShot Smart Shutdown
+Comment=Monitor OpenShot export and shutdown when finished
+Exec=bash -c 'minutes=1; while pgrep -f "openshot-qt" > /dev/null; do sleep 60; echo "$minutes minute(s) in and export still running..."; ((minutes++)); done && systemctl poweroff'
+Icon=system-shutdown
+Categories=Utility;
+
