@@ -25,6 +25,7 @@ Lightweight, event-driven Bash scripts that restore per-workspace wallpaper swit
 
 ### 2. Smart Shutdown Launchers (`shutdown-after/`)
 `.desktop` launchers that monitor long-running video renders, exports, or conversions and automatically power off your Linux machine (`systemctl poweroff`) once the background process finishes, ideal when you need to step out while a multi-hour job is running.
+
 Start your render, then double-click the launcher, and go live your life, go to sleep, take your dog for a hike, or go out to dinner with your wife. **Your computer will power itself off automatically as soon as the job finishes.**
 
 * **`shotcut-shutdown.desktop`**:  Watches Shotcut's background render engine (`melt-7`).
