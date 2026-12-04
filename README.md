@@ -1,4 +1,4 @@
-# mytoolbox
+# My Linux toolbox
 
 <p align="center">
   <img src="https://shields.io/badge/Platform-Linux%20Mint%20%7C%20Debian%20%7C%20Ubuntu-4cc61e?style=flat" alt="Platform" />
